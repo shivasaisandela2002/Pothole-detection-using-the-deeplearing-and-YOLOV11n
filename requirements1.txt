@@ -34,3 +34,6 @@ requests>=2.28.0
 
 # Hardware Benchmarking & Data Visualization
 matplotlib>=3.7.0
+
+pillow-heif>=0.13.0
+streamlit-geolocation>=1.0.0
