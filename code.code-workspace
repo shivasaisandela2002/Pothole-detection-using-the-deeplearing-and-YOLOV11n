@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../data"
+		},
+		{
+			"path": "../demo_videos"
+		},
+		{
+			"path": "../docs"
+		},
+		{
+			"path": "../models"
+		}
+	]
+}
