@@ -1,1 +1,1 @@
-# Pothole-detection-using-the-deeplearing-and-YOLOV11n
+# Pothole-detection-using-the-deeplearning-and-YOLOV11n
