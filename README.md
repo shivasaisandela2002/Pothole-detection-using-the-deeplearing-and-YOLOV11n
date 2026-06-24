@@ -39,4 +39,8 @@ Start the Streamlit dashboard by typing this command:
 ```
 streamlit run app.py
 ```
+### 📸 System Output & Results
+
+Below is an example of the YOLOv11 Edge Vision Engine successfully detecting a road hazard and generating the spatial telemetry:
+
 
