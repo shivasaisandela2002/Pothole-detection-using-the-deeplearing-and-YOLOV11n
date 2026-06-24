@@ -14,5 +14,5 @@ When a user uploads a photo of a damaged road, the system uses an AI vision mode
 **Step 1: Download the Project**
 Download this code to your computer or use Git to clone it into a new folder:
 ```bash
-git clone [https://github.com/YourUsername/SmartCity-Pothole-Detection.git](https://github.com/YourUsername/SmartCity-Pothole-Detection.git)
+git clone https://github.com/shivasaisandela2002/Pothole-detection-using-the-deeplearing-and-YOLOV11n.git
 cd SmartCity-Pothole-Detection
